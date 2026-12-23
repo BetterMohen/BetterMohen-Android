@@ -46,7 +46,7 @@
 
 - `BetterMohen/BetterMohen-Android`：`e79a0af`（干净仓库 + 本文档）。
 - `BetterMohen/mohen-main-ori`：`42dea3f`（code only，lib/assets/png 已排除）。
-- DeepWiki 索引：用 deepwiki MCP（connector `deepwiki`，https://mcp.deepwiki.com/mcp）查询两个仓库的索引结果；只支持 GitHub 公开仓库。
+- DeepWiki 索引：DeepWiki 只索引 mohen-main-ori（用户操作）；索引完成后用 deepwiki MCP（connector `deepwiki`）确认。
 
 ## 8. 下一步
 
