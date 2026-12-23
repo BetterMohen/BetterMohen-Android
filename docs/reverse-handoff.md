@@ -46,7 +46,7 @@
 
 - `BetterMohen/BetterMohen-Android`：`e79a0af`（干净仓库 + 本文档）。
 - `BetterMohen/mohen-main-ori`：`42dea3f`（code only，lib/assets/png 已排除）。
-- DeepWiki 索引：DeepWiki 只索引 mohen-main-ori（用户操作）；索引完成后用 deepwiki MCP（connector `deepwiki`）确认。
+- DeepWiki 索引：BetterMohen-Android 已被索引（GitHub 集成页手滑点的，DeepWiki 连仓库历史里的 jadx_work 源码一起爬了，架构页覆盖 com.mohen.edu/ink/practice）。注意：wiki 的 InkPresenter 描述基于 CLI 反编译原版（保留控制流 gap），**权威触控逻辑以本文档第 2/3 节与 mohen-main-ori 为准**。确认方式：DSH 桥接调 ask_wiki_question 会超时（deepwiki 答题要几分钟），直接 curl https://mcp.deepwiki.com/mcp 走 streamable-HTTP（initialize → notifications/initialized → tools/call；该端点无状态，SID 为空也能用）。
 
 ## 8. 下一步
 
